@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>Sales Dashboard</h1>
+      <p>Visual sales analysis with revenue, trends, regions, products, and reps.</p>
+    </div>
+  </header>
+
+  <main class="dashboard-grid">
+    <section class="card">
+      <h2>Revenue by Region</h2>
+      <canvas id="regionChart"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Monthly Sales Trend</h2>
+      <canvas id="trendChart"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Product Sales Distribution</h2>
+      <canvas id="productChart"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Customers by Segment</h2>
+      <canvas id="segmentChart"></canvas>
+    </section>
+
+    <section class="card wide-card">
+      <h2>Top Sales Reps</h2>
+      <canvas id="repChart"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
